@@ -1,0 +1,28 @@
+{
+  "name": "modelos-ere-y-erte-espana-parte-2",
+  "owner": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "metadata": {
+    "description": "Despido colectivo y ERTE: 19 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (periodo de consultas, comisión negociadora, ERTE por causas ETOP y fuerza mayor, Mecanismo RED, autoridad laboral). Parte 2 de 2: demandas, papeletas y reclamaciones previas, escritos y solicitudes, actas, acuerdos, planes y protocolos, documentos, certificados y modelos oficiales. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "modelos-ere-y-erte-espana-parte-2",
+      "source": "./",
+      "description": "Despido colectivo y ERTE: 19 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (periodo de consultas, comisión negociadora, ERTE por causas ETOP y fuerza mayor, Mecanismo RED, autoridad laboral). Parte 2 de 2: demandas, papeletas y reclamaciones previas, escritos y solicitudes, actas, acuerdos, planes y protocolos, documentos, certificados y modelos oficiales. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "1.0.0",
+      "category": "legal",
+      "keywords": [
+        "jurisprudenciator",
+        "legal",
+        "españa",
+        "formularios",
+        "modelos",
+        "despido-colectivo-y-erte"
+      ]
+    }
+  ]
+}
